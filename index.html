@@ -1,229 +1,734 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mateo Bragunde | Desarrollador Full-Stack</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-    <header class="encabezadoNavegacion">
-        <div class="contenedor contenedorNavegacion">
-            <a href="#" class="marca">&lt;Mateo.dev /&gt;</a>
-            <nav class="barraNavegacion">
-                <ul class="listaNavegacion">
-                    <li><a href="#inicio" class="enlaceNavegacion">Inicio</a></li>
-                    <li><a href="#sobreMi" class="enlaceNavegacion">Sobre mí</a></li>
-                    <li><a href="#tecnologias" class="enlaceNavegacion">Tecnologías</a></li>
-                    <li><a href="#proyectos" class="enlaceNavegacion">Proyectos</a></li>
-                    <li><a href="#contacto" class="enlaceNavegacion">Contacto</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <section id="inicio" class="seccionInicio">
-        <div class="contenedor contenedorInicio">
-            <div class="bloqueAvatar">
-                <div class="marcoAvatar">
-                    <img src="FotoPerfil.jpg" alt="Foto de Mateo Bragunde" class="imagenPerfil">
-                </div>
-            </div>
-
-            <div class="contenidoInicio">
-                <span class="insigniaEstado"><i class="fa-solid fa-circle"></i> Disponible para oportunidades IT</span>
-                <span class="insigniaCredencial"><i class="fa-solid fa-certificate"></i> Título Intermedio: Programador Web — Universidad ORT</span>
-                <h1>¡Hola! Soy <span class="textoResaltado">Mateo Bragunde</span></h1>
-                <h2>Desarrollador Full-Stack | React • Node.js • .NET • C#</h2>
-                <p>Desarrollador Full-Stack con sólida experiencia en soluciones web integrales. Combino interfaces interactivas en el Front-End (<strong>React, JavaScript ES6+, Bootstrap, CSS3</strong>) con arquitecturas robustas en el Back-End (<strong>C# / .NET Core, Node.js, Java, SQL Server</strong>).</p>
-
-                <div class="botonesInicio">
-                    <a href="#contacto" class="boton botonPrincipal"><i class="fa-solid fa-paper-plane"></i> Contactar</a>
-                    <a href="#proyectos" class="boton botonSecundario"><i class="fa-solid fa-code"></i> Ver Proyectos</a>
-                </div>
-
-                <div class="enlacesSociales">
-                    <a href="https://github.com/MateoB18" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/mateo-bragunde-dufour-627602361" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="mailto:mateobragunde11@gmail.com" aria-label="Correo"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div class="franjaCarrera"></div>
-
-    <section id="sobreMi" class="seccionGenerica">
-        <div class="contenedor">
-            <h2 class="tituloSeccion"><i class="fa-solid fa-user"></i> Sobre Mí</h2>
-            <div class="tarjetaBase">
-                <p>Estudiante de <strong>4.º semestre de Analista en TI en Universidad ORT Uruguay</strong>. Me apasiona el desarrollo Full-Stack, abordando desde el diseño de la interfaz visual y la experiencia de usuario hasta la arquitectura de datos y la lógica del servidor.</p>
-                <p>Dominio fluido de <strong>JavaScript ES6+, Node.js y React</strong> trabajando en <strong>VS Code</strong>, complementado con el ecosistema corporativo de <strong>C#, .NET Core, Java y SQL Server</strong>. Aplico componentes responsivos con CSS3 y Bootstrap, garantizando aplicaciones ágiles y funcionales.</p>
-                <p><i class="fa-solid fa-certificate"></i> Obtuve el <strong>Título Intermedio de Programador Web</strong> otorgado por la Universidad ORT Uruguay.</p>
-            </div>
-
-            <h3 class="tituloSubseccion">Fuera del código</h3>
-            <div class="grillaHobbies">
-                <div class="tarjetaHobby">
-                    <i class="fa-solid fa-flag-checkered iconoHobby"></i>
-                    <h4>Fórmula 1</h4>
-                    <p>Fanático de Red Bull y Max Verstappen. Velocidad, consistencia, confianza y estrategia pura: ¡cada acción y milésima cuentan!</p>
-                </div>
-                <div class="tarjetaHobby">
-                    <i class="fa-solid fa-gamepad iconoHobby"></i>
-                    <h4>Videojuegos</h4>
-                    <p>Gamer de toda la vida. Ahí aprendí a no rendirme a la primera.</p>
-                </div>
-                <div class="tarjetaHobby">
-                    <i class="fa-solid fa-futbol iconoHobby"></i>
-                    <h4>Fútbol</h4>
-                    <p>Jugar un fútbol 5 con amigos o ver un partido de Premier que te obliga a quedarte hasta el minuto final: ¡cualquier cosa puede pasar!</p>
-                </div>
-                <div class="tarjetaHobby">
-                    <i class="fa-solid fa-mug-hot iconoHobby"></i>
-                    <h4>Plan tranqui</h4>
-                    <p>Mis noches "locas" de sábado se resumen en jueguitos y series.</p>
-                </div>
-            </div>
-
-            <div class="tarjetaReflexion">
-                <i class="fa-solid fa-bolt iconoReflexion"></i>
-                <p>Me apasiona cómo un solo pensamiento, una idea, o una décima de segundo puede cambiarlo todo. Ya sea en un pit stop, una jugada o una línea de código: nada de eso funciona sin un equipo bien sincronizado.</p>
-            </div>
-        </div>
-    </section>
-
-    <div class="franjaCarrera"></div>
-
-    <section id="tecnologias" class="seccionGenerica">
-        <div class="contenedor">
-            <h2 class="tituloSeccion"><i class="fa-solid fa-laptop-code"></i> Stack Tecnológico</h2>
-            <div class="grillaHabilidades">
-                <div class="tarjetaHabilidad">
-                    <i class="fa-brands fa-react iconoTecnologia"></i>
-                    <h3>Front-End</h3>
-                    <p>React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, diseño responsive y consumo de APIs RESTful.</p>
-                </div>
-                <div class="tarjetaHabilidad">
-                    <i class="fa-brands fa-node-js iconoTecnologia"></i>
-                    <h3>Back-End & JS Node</h3>
-                    <p>Node.js, Express, desarrollo e integración de APIs REST, entornos VS Code, manejo de JSON y asincronismo.</p>
-                </div>
-                <div class="tarjetaHabilidad">
-                    <i class="fa-solid fa-server iconoTecnologia"></i>
-                    <h3>.NET, Java & DBs</h3>
-                    <p>C#, .NET Core, Entity Framework, Java, SQL Server, Programación Orientada a Objetos, Estructuras de Datos y Arquitectura en capas.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div class="franjaCarrera"></div>
-
-    <section id="proyectos" class="seccionGenerica">
-        <div class="contenedor">
-            <h2 class="tituloSeccion"><i class="fa-solid fa-diagram-project"></i> Proyectos Destacados</h2>
-            <div class="grillaProyectos">
-
-                <div class="tarjetaProyecto">
-                    <div class="encabezadoProyecto">
-                        <i class="fa-solid fa-folder-open iconoCarpeta"></i>
-                        <div class="enlacesInternosProyecto">
-                            <a href="https://github.com/MateoB18/GameTracker" target="_blank" aria-label="Código en GitHub"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3>GameTracker AI — Plataforma Full-Stack</h3>
-                    <p>Aplicación web interactiva desarrollada con <strong>React, JavaScript y Node.js</strong> en VS Code. Integra la API de RAWG para catálogo de videojuegos y un asistente con IA para sugerencias inteligentes, gestión de avatar y personalización.</p>
-                    <ul class="etiquetasProyecto">
-                        <li>React</li>
-                        <li>JavaScript</li>
-                        <li>Node.js</li>
-                        <li>CSS3</li>
-                        <li>RAWG API</li>
-                        <li>Vercel</li>
-                    </ul>
-                </div>
-
-                <div class="tarjetaProyecto">
-                    <div class="encabezadoProyecto">
-                        <i class="fa-solid fa-folder-open iconoCarpeta"></i>
-                        <div class="enlacesInternosProyecto">
-                            <a href="https://github.com/MateoB18/Roteo" target="_blank" aria-label="Código en GitHub"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3>Roteo — Sistema de Gestión Interna</h3>
-                    <p>Sistema empresarial desarrollado en C# y .NET Core MVC. Implementa arquitectura en capas limpia, DTOs, Mappers, Entity Framework y persistencia con SQL Server.</p>
-                    <ul class="etiquetasProyecto">
-                        <li>C#</li>
-                        <li>.NET Core</li>
-                        <li>Entity Framework</li>
-                        <li>SQL Server</li>
-                    </ul>
-                </div>
-
-                <div class="tarjetaProyecto">
-                    <div class="encabezadoProyecto">
-                        <i class="fa-solid fa-folder-open iconoCarpeta"></i>
-                        <div class="enlacesInternosProyecto">
-                            <a href="https://github.com/MateoB18/Sistema-Aeropuerto" target="_blank" aria-label="Código en GitHub"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3>Sistema Aeropuerto — Algoritmos & Estructuras de Datos</h3>
-                    <p>Aplicación desarrollada en Java (NetBeans) para la gestión dinámica de operaciones aeroportuarias. Implementa estructuras de datos genéricas (listas, pilas y colas) aplicando el principio de encapsulamiento y abstracción de caja negra.</p>
-                    <ul class="etiquetasProyecto">
-                        <li>Java</li>
-                        <li>NetBeans</li>
-                        <li>Estructuras de Datos</li>
-                        <li>Pilas & Colas</li>
-                        <li>POO</li>
-                    </ul>
-                </div>
-
-                <div class="tarjetaProyecto">
-                    <div class="encabezadoProyecto">
-                        <i class="fa-solid fa-folder-open iconoCarpeta"></i>
-                        <div class="enlacesInternosProyecto">
-                            <a href="https://github.com/MateoB18/Clinica-New-Age" target="_blank" aria-label="Código en GitHub"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3>Clínica New Age — Base de Datos II</h3>
-                    <p>Sistema de gestión clínica desarrollado en T-SQL, con lógica de negocio implementada directamente en la base de datos: consultas complejas, procedimientos almacenados, triggers y vistas para mantener la integridad y automatizar procesos.</p>
-                    <ul class="etiquetasProyecto">
-                        <li>T-SQL</li>
-                        <li>Procedimientos Almacenados</li>
-                        <li>Triggers</li>
-                        <li>Vistas</li>
-                        <li>Índices</li>
-                        <li>Subconsultas & CTEs</li>
-                    </ul>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <div class="franjaCarrera"></div>
-
-    <section id="contacto" class="seccionGenerica">
-        <div class="contenedor">
-            <h2 class="tituloSeccion"><i class="fa-solid fa-envelope"></i> Contacto</h2>
-            <div class="cajaContacto">
-                <p>¿Tienes un proyecto en mente, buscas un Desarrollador Full-Stack o deseas conversar sobre oportunidades laborales? ¡Ponte en contacto conmigo!</p>
-                <a href="mailto:mateobragunde11@gmail.com" class="boton botonPrincipal"><i class="fa-solid fa-paper-plane"></i> Enviar Mensaje</a>
-            </div>
-        </div>
-    </section>
-
-    <footer class="piePagina">
-        <div class="contenedor">
-            <p>&copy; 2026 Mateo Bragunde Dufour. Desarrollador Full-Stack.</p>
-        </div>
-    </footer>
-
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Mateo Bragunde | Desarrollador Full Stack
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <link href="styles.css" rel="stylesheet"/>
+  <meta content="Portfolio de Mateo Bragunde, Programador Web y desarrollador Full Stack. Proyectos, tecnologías, formación y contacto." name="description"/>
+  <meta content="#0a0b0d" name="theme-color"/>
+ </head>
+ <body>
+  <header class="encabezadoNavegacion">
+   <div class="contenedor contenedorNavegacion">
+    <a class="marca" href="#inicio">
+     &lt;Mateo.dev /&gt;
+    </a>
+    <button aria-controls="barraNavegacion" aria-expanded="false" aria-label="Abrir menú" class="botonMenu" type="button">
+     <i aria-hidden="true" class="fa-solid fa-bars">
+     </i>
+    </button>
+    <nav class="barraNavegacion" id="barraNavegacion">
+     <ul class="listaNavegacion">
+      <li>
+       <a class="enlaceNavegacion" href="#inicio">
+        Inicio
+       </a>
+      </li>
+      <li>
+       <a class="enlaceNavegacion" href="#sobreMi">
+        Sobre mí
+       </a>
+      </li>
+      <li>
+       <a class="enlaceNavegacion" href="#tecnologias">
+        Tecnologías
+       </a>
+      </li>
+      <li>
+       <a class="enlaceNavegacion" href="#proyectos">
+        Proyectos
+       </a>
+      </li>
+      <li>
+       <a class="enlaceNavegacion" href="#contacto">
+        Contacto
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <section class="seccionInicio" id="inicio">
+   <div class="contenedor contenedorInicio">
+    <div class="bloqueAvatar">
+     <div class="marcoAvatar">
+      <img alt="Foto de Mateo Bragunde" class="imagenPerfil" height="210" src="assets/img/FotoPerfil.webp" width="210"/>
+     </div>
+    </div>
+    <div class="contenidoInicio">
+     <span class="insigniaEstado">
+      <i class="fa-solid fa-circle">
+      </i>
+      Disponible para oportunidades IT
+     </span>
+     <span class="insigniaCredencial">
+      <i class="fa-solid fa-certificate">
+      </i>
+      Programador Web — ORT Uruguay
+     </span>
+     <h1>
+      ¡Hola! Soy
+      <span class="textoResaltado">
+       Mateo Bragunde
+      </span>
+     </h1>
+     <h2>
+      Full Stack Developer
+     </h2>
+     <p class="stackPrincipal">
+      C# · .NET · SQL Server · T-SQL · JavaScript
+     </p>
+     <p>
+      Apasionado por el desarrollo de software, la arquitectura backend y el diseño de bases de datos. Enfocado en construir aplicaciones funcionales y mantenibles, aplicando buenas prácticas de programación.
+     </p>
+     <div class="botonesInicio">
+      <a class="boton botonPrincipal" href="#contacto">
+       <i class="fa-solid fa-paper-plane">
+       </i>
+       Contactar
+      </a>
+      <a class="boton botonSecundario" href="#proyectos">
+       <i class="fa-solid fa-code">
+       </i>
+       Ver Proyectos
+      </a>
+      <a class="boton botonSecundario" href="assets/docs/MateoBragunde.pdf" rel="noopener noreferrer" target="_blank">
+       <i class="fa-solid fa-file-pdf">
+       </i>
+       Ver CV
+      </a>
+     </div>
+     <div class="enlacesSociales">
+      <a aria-label="GitHub" href="https://github.com/MateoB18" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-github">
+       </i>
+      </a>
+      <a aria-label="LinkedIn" href="https://www.linkedin.com/in/mateo-bragunde-dufour-627602361" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-linkedin">
+       </i>
+      </a>
+      <a aria-label="Correo" href="mailto:mateobragunde11@gmail.com">
+       <i class="fa-solid fa-envelope">
+       </i>
+      </a>
+     </div>
+    </div>
+   </div>
+  </section>
+  <div class="franjaCarrera">
+  </div>
+  <section class="seccionGenerica" id="sobreMi">
+   <div class="contenedor">
+    <h2 class="tituloSeccion">
+     <i class="fa-solid fa-user">
+     </i>
+     Sobre Mí
+    </h2>
+    <div class="tarjetaBase">
+     <p>
+      Soy desarrollador Full Stack, titulado como
+      <strong>
+       Programador Web
+      </strong>
+      y actualmente estudiante de
+      <strong>
+       Analista en Tecnologías de la Información en Universidad ORT Uruguay
+      </strong>
+      .
+     </p>
+     <p>
+      Mis principales fortalezas son C#, .NET, SQL Server, T-SQL y JavaScript. Me interesa resolver problemas y desarrollar soluciones desde la interfaz hasta la lógica de negocio y la persistencia de datos, aplicando arquitectura en capas, principios SOLID y buenas prácticas de programación.
+     </p>
+    </div>
+    <h3 class="tituloSubseccion">
+     Formación académica
+    </h3>
+    <div class="grillaFormacion">
+     <article class="tarjetaFormacion">
+      <i class="fa-solid fa-certificate iconoFormacion">
+      </i>
+      <div>
+       <h4>
+        Programador Web
+       </h4>
+       <p>
+        Universidad ORT Uruguay · 2026
+       </p>
+       <span class="estadoTitulo">
+        Título obtenido
+       </span>
+      </div>
+     </article>
+     <article class="tarjetaFormacion">
+      <i class="fa-solid fa-graduation-cap iconoFormacion">
+      </i>
+      <div>
+       <h4>
+        Analista en Tecnologías de la Información
+       </h4>
+       <p>
+        Universidad ORT Uruguay · 2024–2027
+       </p>
+       <span class="estadoCurso">
+        En curso
+       </span>
+      </div>
+     </article>
+    </div>
+   </div>
+  </section>
+  <div class="franjaCarrera">
+  </div>
+  <section class="seccionGenerica" id="tecnologias">
+   <div class="contenedor">
+    <h2 class="tituloSeccion">
+     <i class="fa-solid fa-laptop-code">
+     </i>
+     Stack Tecnológico
+    </h2>
+    <div class="grillaHabilidades">
+     <article class="tarjetaHabilidad">
+      <i class="fa-solid fa-server iconoTecnologia">
+      </i>
+      <h3>
+       Backend
+      </h3>
+      <ul class="etiquetasProyecto">
+       <li>
+        C#
+       </li>
+       <li>
+        .NET
+       </li>
+       <li>
+        ASP.NET Core
+       </li>
+       <li>
+        MVC
+       </li>
+       <li>
+        Web API
+       </li>
+       <li>
+        Node.js
+       </li>
+       <li>
+        Express
+       </li>
+       <li>
+        Java
+       </li>
+      </ul>
+     </article>
+     <article class="tarjetaHabilidad">
+      <i class="fa-brands fa-react iconoTecnologia">
+      </i>
+      <h3>
+       Frontend
+      </h3>
+      <ul class="etiquetasProyecto">
+       <li>
+        JavaScript
+       </li>
+       <li>
+        React.js
+       </li>
+       <li>
+        HTML5
+       </li>
+       <li>
+        CSS3
+       </li>
+       <li>
+        Bootstrap
+       </li>
+       <li>
+        Ionic Framework
+       </li>
+      </ul>
+     </article>
+     <article class="tarjetaHabilidad">
+      <i class="fa-solid fa-database iconoTecnologia">
+      </i>
+      <h3>
+       Bases de datos y ORM
+      </h3>
+      <ul class="etiquetasProyecto">
+       <li>
+        SQL Server
+       </li>
+       <li>
+        SQL
+       </li>
+       <li>
+        T-SQL
+       </li>
+       <li>
+        MongoDB
+       </li>
+       <li>
+        EF Core
+       </li>
+       <li>
+        LINQ
+       </li>
+      </ul>
+     </article>
+     <article class="tarjetaHabilidad">
+      <i class="fa-solid fa-flask iconoTecnologia">
+      </i>
+      <h3>
+       Testing y APIs
+      </h3>
+      <ul class="etiquetasProyecto">
+       <li>
+        Postman
+       </li>
+       <li>
+        Swagger
+       </li>
+       <li>
+        Jest
+       </li>
+       <li>
+        Pruebas unitarias
+       </li>
+      </ul>
+     </article>
+     <article class="tarjetaHabilidad">
+      <i class="fa-solid fa-cloud iconoTecnologia">
+      </i>
+      <h3>
+       Cloud y despliegue
+      </h3>
+      <ul class="etiquetasProyecto">
+       <li>
+        Azure
+       </li>
+       <li>
+        AWS
+       </li>
+       <li>
+        Vercel
+       </li>
+       <li>
+        Cloudinary
+       </li>
+      </ul>
+     </article>
+     <article class="tarjetaHabilidad">
+      <i class="fa-solid fa-code-branch iconoTecnologia">
+      </i>
+      <h3>
+       Herramientas y metodologías
+      </h3>
+      <ul class="etiquetasProyecto">
+       <li>
+        Git
+       </li>
+       <li>
+        GitHub
+       </li>
+       <li>
+        Scrum
+       </li>
+       <li>
+        Kanban
+       </li>
+       <li>
+        Trello
+       </li>
+      </ul>
+     </article>
+    </div>
+    <article class="tarjetaHabilidad tarjetaArquitectura">
+     <i class="fa-solid fa-layer-group iconoTecnologia">
+     </i>
+     <h3>
+      Arquitectura y buenas prácticas
+     </h3>
+     <ul class="etiquetasProyecto">
+      <li>
+       POO
+      </li>
+      <li>
+       SOLID
+      </li>
+      <li>
+       Clean Code
+      </li>
+      <li>
+       Arquitectura en capas
+      </li>
+      <li>
+       Patrón repositorio
+      </li>
+      <li>
+       DTOs
+      </li>
+      <li>
+       Mappers
+      </li>
+      <li>
+       UML
+      </li>
+      <li>
+       JWT
+      </li>
+     </ul>
+    </article>
+   </div>
+  </section>
+  <div class="franjaCarrera">
+  </div>
+  <section class="seccionGenerica" id="proyectos">
+   <div class="contenedor">
+    <h2 class="tituloSeccion">
+     <i class="fa-solid fa-diagram-project">
+     </i>
+     Proyectos Destacados
+    </h2>
+    <p class="descripcionSeccion">
+     Proyectos académicos y personales con repositorios públicos, código fuente y documentación técnica disponibles para su revisión.
+    </p>
+    <div class="grillaProyectos">
+     <article class="tarjetaProyecto">
+      <div class="encabezadoProyecto">
+       <i class="fa-solid fa-boxes-stacked iconoCarpeta">
+       </i>
+       <div class="enlacesInternosProyecto">
+        <a aria-label="Código en GitHub" href="https://github.com/MateoB18/Roteo" rel="noopener noreferrer" target="_blank">
+         <i class="fa-brands fa-github">
+         </i>
+        </a>
+       </div>
+      </div>
+      <span class="categoriaProyecto">
+       DESARROLLO .NET
+      </span>
+      <h3>
+       Roteo — Sistema de Gestión Interna
+      </h3>
+      <p>
+       Sistema de gestión empresarial desarrollado con C#, .NET, MVC, Entity Framework Core y SQL Server. Implementación de arquitectura en capas, DTOs y Mappers.
+      </p>
+      <ul class="etiquetasProyecto">
+       <li>
+        C#
+       </li>
+       <li>
+        .NET
+       </li>
+       <li>
+        ASP.NET Core
+       </li>
+       <li>
+        MVC
+       </li>
+       <li>
+        EF Core
+       </li>
+       <li>
+        SQL Server
+       </li>
+       <li>
+        DTOs
+       </li>
+       <li>
+        Mappers
+       </li>
+      </ul>
+      <a class="enlaceProyecto" href="https://github.com/MateoB18/Roteo" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-github">
+       </i>
+       Ver repositorio
+       <i class="fa-solid fa-arrow-up-right-from-square">
+       </i>
+      </a>
+     </article>
+     <article class="tarjetaProyecto">
+      <div class="encabezadoProyecto">
+       <i class="fa-solid fa-gamepad iconoCarpeta">
+       </i>
+       <div class="enlacesInternosProyecto">
+        <a aria-label="Código en GitHub" href="https://github.com/MateoB18/GameTracker" rel="noopener noreferrer" target="_blank">
+         <i class="fa-brands fa-github">
+         </i>
+        </a>
+       </div>
+      </div>
+      <span class="categoriaProyecto">
+       FULL STACK · IA
+      </span>
+      <h3>
+       GameTracker AI — Plataforma Full-Stack
+      </h3>
+      <p>
+       Plataforma web Full Stack con React, JavaScript, Node.js y MongoDB. Integración de la API RAWG, asistencia mediante inteligencia artificial y personalización de usuarios.
+      </p>
+      <ul class="etiquetasProyecto">
+       <li>
+        React
+       </li>
+       <li>
+        JavaScript
+       </li>
+       <li>
+        Node.js
+       </li>
+       <li>
+        MongoDB
+       </li>
+       <li>
+        RAWG API
+       </li>
+       <li>
+        Vercel
+       </li>
+      </ul>
+      <a class="enlaceProyecto" href="https://github.com/MateoB18/GameTracker" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-github">
+       </i>
+       Ver repositorio
+       <i class="fa-solid fa-arrow-up-right-from-square">
+       </i>
+      </a>
+     </article>
+     <article class="tarjetaProyecto">
+      <div class="encabezadoProyecto">
+       <i class="fa-solid fa-database iconoCarpeta">
+       </i>
+       <div class="enlacesInternosProyecto">
+        <a aria-label="Código en GitHub" href="https://github.com/MateoB18/Clinica-New-Age" rel="noopener noreferrer" target="_blank">
+         <i class="fa-brands fa-github">
+         </i>
+        </a>
+       </div>
+      </div>
+      <span class="categoriaProyecto">
+       BASES DE DATOS
+      </span>
+      <h3>
+       Clínica New Age — Base de Datos II
+      </h3>
+      <p>
+       Sistema de gestión de bases de datos con SQL Server y T-SQL. Consultas complejas, procedimientos almacenados, triggers, vistas e índices.
+      </p>
+      <ul class="etiquetasProyecto">
+       <li>
+        SQL Server
+       </li>
+       <li>
+        T-SQL
+       </li>
+       <li>
+        Procedimientos almacenados
+       </li>
+       <li>
+        Triggers
+       </li>
+       <li>
+        Vistas
+       </li>
+       <li>
+        Índices
+       </li>
+       <li>
+        CTEs
+       </li>
+      </ul>
+      <a class="enlaceProyecto" href="https://github.com/MateoB18/Clinica-New-Age" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-github">
+       </i>
+       Ver repositorio
+       <i class="fa-solid fa-arrow-up-right-from-square">
+       </i>
+      </a>
+     </article>
+     <article class="tarjetaProyecto">
+      <div class="encabezadoProyecto">
+       <i class="fa-solid fa-plane iconoCarpeta">
+       </i>
+       <div class="enlacesInternosProyecto">
+        <a aria-label="Código en GitHub" href="https://github.com/MateoB18/Sistema-Aeropuerto" rel="noopener noreferrer" target="_blank">
+         <i class="fa-brands fa-github">
+         </i>
+        </a>
+       </div>
+      </div>
+      <span class="categoriaProyecto">
+       ALGORITMOS Y ESTRUCTURAS
+      </span>
+      <h3>
+       Sistema Aeropuerto — Algoritmos &amp; Estructuras de Datos
+      </h3>
+      <p>
+       Aplicación Java para la gestión de operaciones aeroportuarias mediante algoritmos, estructuras de datos genéricas y programación orientada a objetos.
+      </p>
+      <ul class="etiquetasProyecto">
+       <li>
+        Java
+       </li>
+       <li>
+        NetBeans
+       </li>
+       <li>
+        Listas
+       </li>
+       <li>
+        Pilas
+       </li>
+       <li>
+        Colas
+       </li>
+       <li>
+        POO
+       </li>
+      </ul>
+      <a class="enlaceProyecto" href="https://github.com/MateoB18/Sistema-Aeropuerto" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-github">
+       </i>
+       Ver repositorio
+       <i class="fa-solid fa-arrow-up-right-from-square">
+       </i>
+      </a>
+     </article>
+    </div>
+    <div class="accionesProyectos">
+     <a class="boton botonSecundario" href="https://github.com/MateoB18?tab=repositories" rel="noopener noreferrer" target="_blank">
+      <i class="fa-brands fa-github">
+      </i>
+      Ver todos mis repositorios
+     </a>
+    </div>
+   </div>
+  </section>
+  <section class="seccionGenerica" id="intereses">
+   <div class="contenedor">
+    <h2 class="tituloSeccion">
+     <i class="fa-solid fa-flag-checkered">
+     </i>
+     Fuera del código
+    </h2>
+    <div class="grillaHobbies">
+     <div class="tarjetaHobby">
+      <i class="fa-solid fa-flag-checkered iconoHobby">
+      </i>
+      <h4>
+       Fórmula 1
+      </h4>
+      <p>
+       Fanático de Red Bull y Max Verstappen. Velocidad, consistencia, confianza y estrategia pura: ¡cada acción y milésima cuentan!
+      </p>
+     </div>
+     <div class="tarjetaHobby">
+      <i class="fa-solid fa-gamepad iconoHobby">
+      </i>
+      <h4>
+       Videojuegos
+      </h4>
+      <p>
+       Gamer de toda la vida. Ahí aprendí a no rendirme a la primera.
+      </p>
+     </div>
+     <div class="tarjetaHobby">
+      <i class="fa-solid fa-futbol iconoHobby">
+      </i>
+      <h4>
+       Fútbol
+      </h4>
+      <p>
+       Jugar un fútbol 5 con amigos o ver un partido de Premier que te obliga a quedarte hasta el minuto final: ¡cualquier cosa puede pasar!
+      </p>
+     </div>
+     <div class="tarjetaHobby">
+      <i class="fa-solid fa-mug-hot iconoHobby">
+      </i>
+      <h4>
+       Plan tranqui
+      </h4>
+      <p>
+       Mis noches "locas" de sábado se resumen en jueguitos y series.
+      </p>
+     </div>
+    </div>
+    <div class="tarjetaReflexion">
+     <i class="fa-solid fa-bolt iconoReflexion">
+     </i>
+     <p>
+      Me apasiona cómo un solo pensamiento, una idea, o una décima de segundo puede cambiarlo todo. Ya sea en un pit stop, una jugada o una línea de código: nada de eso funciona sin un equipo bien sincronizado.
+     </p>
+    </div>
+   </div>
+  </section>
+  <div class="franjaCarrera">
+  </div>
+  <section class="seccionGenerica" id="contacto">
+   <div class="contenedor">
+    <h2 class="tituloSeccion">
+     <i class="fa-solid fa-envelope">
+     </i>
+     Contacto
+    </h2>
+    <div class="tarjetaBase objetivoProfesional">
+     <h3>
+      Objetivo profesional
+     </h3>
+     <p>
+      Busco mi primera oportunidad laboral en el sector IT, principalmente en desarrollo Full Stack, Backend y .NET. También estoy abierto a oportunidades en QA Testing y desarrollo de bases de datos.
+     </p>
+    </div>
+    <div class="cajaContacto">
+     <p>
+      Estoy abierto a oportunidades laborales, propuestas profesionales y colaboraciones en proyectos de desarrollo de software.
+     </p>
+     <div class="enlacesContacto">
+      <a href="mailto:mateobragunde11@gmail.com">
+       <i class="fa-solid fa-envelope">
+       </i>
+       mateobragunde11@gmail.com
+      </a>
+      <a href="https://www.linkedin.com/in/mateo-bragunde-dufour-627602361" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-linkedin">
+       </i>
+       LinkedIn
+      </a>
+      <a href="https://github.com/MateoB18" rel="noopener noreferrer" target="_blank">
+       <i class="fa-brands fa-github">
+       </i>
+       GitHub / MateoB18
+      </a>
+     </div>
+     <div class="botonesContacto">
+      <a class="boton botonPrincipal" href="mailto:mateobragunde11@gmail.com">
+       <i class="fa-solid fa-paper-plane">
+       </i>
+       Enviar mensaje
+      </a>
+      <a class="boton botonSecundario" download="" href="assets/docs/MateoBragunde.pdf">
+       <i class="fa-solid fa-download">
+       </i>
+       Descargar CV
+      </a>
+     </div>
+    </div>
+   </div>
+  </section>
+  <footer class="piePagina">
+   <div class="contenedor">
+    <p>
+     © 2026 Mateo Bragunde Dufour · Full Stack Developer
+    </p>
+   </div>
+  </footer>
+  <script defer="" src="script.js">
+  </script>
+ </body>
 </html>

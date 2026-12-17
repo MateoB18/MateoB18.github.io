@@ -98,16 +98,16 @@ body {
 
 /* FRANJA DE CARRERA */
 .franjaCarrera {
-    height: 10px;
+    height: 4px;
     width: 100%;
     background: repeating-linear-gradient(
         -45deg,
         var(--rojoCarrera),
-        var(--rojoCarrera) 22px,
-        var(--textoPrincipal) 22px,
-        var(--textoPrincipal) 44px
+        var(--rojoCarrera) 14px,
+        var(--textoPrincipal) 14px,
+        var(--textoPrincipal) 28px
     );
-    opacity: 0.9;
+    opacity: 0.65;
 }
 
 /* INICIO / HERO */
@@ -144,6 +144,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center 30%;
     border-radius: 50%;
     background-color: var(--fondoTarjeta);
 }
@@ -402,7 +403,7 @@ body {
 /* HABILIDADES */
 .grillaHabilidades {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
@@ -442,7 +443,7 @@ body {
 /* PROYECTOS */
 .grillaProyectos {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
 }
 
@@ -569,4 +570,64 @@ body {
     .insigniaCredencial {
         margin-left: 0;
     }
+}
+
+html { scroll-padding-top: 95px; }
+.seccionInicio { padding-bottom: 80px; }
+.contenidoInicio .stackPrincipal { color: var(--azulTexto); font-weight: 600; margin-bottom: 16px; }
+.botonesInicio, .botonesContacto { flex-wrap: wrap; }
+.botonMenu { display: none; color: var(--textoPrincipal); background: transparent; border: 1px solid var(--borde); border-radius: 6px; padding: 9px 13px; font-size: 1.2rem; cursor: pointer; }
+.enlaceNavegacion.activo { color: var(--azulTexto); }
+.grillaFormacion { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.tarjetaFormacion { display: flex; align-items: flex-start; gap: 16px; background: var(--fondoTarjeta); border: 1px solid var(--borde); border-radius: 8px; padding: 24px; }
+.iconoFormacion { color: var(--azulRacingClaro); font-size: 1.6rem; margin-top: 5px; }
+.tarjetaFormacion h4 { font-family: var(--tipografiaDisplay); font-size: 1.25rem; line-height: 1.3; }
+.tarjetaFormacion p { color: var(--textoSecundario); font-size: .9rem; margin: 5px 0; }
+.estadoTitulo { color: var(--amarilloPodio); font-size: .85rem; }
+.estadoCurso { color: var(--azulTexto); font-size: .85rem; }
+.tarjetaArquitectura { margin-top: 25px; }
+.descripcionSeccion { color: var(--textoSecundario); margin: -10px 0 26px; }
+.categoriaProyecto { color: var(--azulTexto); font-family: var(--tipografiaDisplay); font-weight: 600; font-size: .86rem; letter-spacing: .6px; margin-bottom: 6px; }
+.tarjetaProyecto { justify-content: flex-start; }
+.tarjetaProyecto .etiquetasProyecto { margin-top: auto; }
+.enlaceProyecto { display: flex; align-items: center; gap: 9px; color: var(--azulTexto); text-decoration: none; padding-top: 17px; margin-top: 20px; border-top: 1px solid var(--borde); font-weight: 600; font-size: .9rem; }
+.enlaceProyecto i:last-child { margin-left: auto; font-size: .8rem; }
+.enlaceProyecto:hover { color: var(--textoPrincipal); }
+.accionesProyectos { margin-top: 24px; text-align: center; }
+.objetivoProfesional { margin-bottom: 24px; }
+.objetivoProfesional h3 { font-family: var(--tipografiaDisplay); font-size: 1.4rem; margin-bottom: 10px; }
+.enlacesContacto { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 24px; margin: 25px 0; }
+.enlacesContacto a { color: var(--azulTexto); text-decoration: none; overflow-wrap: anywhere; }
+.enlacesContacto a:hover { color: var(--textoPrincipal); }
+.enlacesContacto i { margin-right: 6px; }
+.botonesContacto { display: flex; justify-content: center; gap: 12px; }
+:focus-visible { outline: 2px solid var(--azulTexto); outline-offset: 4px; }
+.aparicion { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+.aparicion.visible { opacity: 1; transform: none; }
+
+@media (max-width: 900px) {
+    .grillaHabilidades { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .listaNavegacion { gap: 16px; }
+}
+@media (max-width: 768px) {
+    .botonMenu { display: block; }
+    .barraNavegacion { position: absolute; top: 75px; left: 0; width: 100%; background: var(--fondoTarjeta); border-bottom: 1px solid var(--borde); }
+    .barraNavegacion.abierta .listaNavegacion { display: flex; flex-direction: column; gap: 0; padding: 10px 20px; }
+    .enlaceNavegacion { display: block; padding: 12px 0; }
+    .seccionInicio { padding: 110px 0 45px; }
+    .seccionGenerica { padding: 45px 0; }
+    .grillaProyectos, .grillaFormacion { grid-template-columns: 1fr; }
+    .marcoAvatar { width: 180px; height: 180px; }
+    .tituloSeccion { font-size: 1.9rem; }
+}
+@media (max-width: 480px) {
+    .grillaHabilidades, .grillaHobbies { grid-template-columns: 1fr; }
+    .tarjetaBase, .tarjetaProyecto, .tarjetaHabilidad, .cajaContacto { padding: 22px; }
+    .boton { padding: 10px 16px; font-size: .95rem; }
+    .insigniaEstado, .insigniaCredencial { font-size: .78rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .aparicion { opacity: 1; transform: none; }
 }
