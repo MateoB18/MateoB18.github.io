@@ -21,27 +21,34 @@ botonMenu.addEventListener('click', () => {
 });
 
 enlaces.forEach(enlace => enlace.addEventListener('click', cerrarMenu));
+
 document.addEventListener('keydown', evento => {
     if (evento.key === 'Escape') cerrarMenu();
 });
 
 function actualizarNavegacion() {
     let seccionActiva = 'inicio';
+
     enlaces.forEach(enlace => {
         const seccion = document.querySelector(enlace.getAttribute('href'));
+
         if (seccion && seccion.getBoundingClientRect().top <= 140) {
             seccionActiva = seccion.id;
         }
     });
+
     enlaces.forEach(enlace => {
         const activo = enlace.getAttribute('href') === '#' + seccionActiva;
+
         enlace.classList.toggle('activo', activo);
+
         if (activo) enlace.setAttribute('aria-current', 'location');
         else enlace.removeAttribute('aria-current');
     });
 }
 
 window.addEventListener('scroll', actualizarNavegacion, { passive: true });
+
 actualizarNavegacion();
 
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
